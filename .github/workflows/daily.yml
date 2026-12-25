@@ -1,0 +1,13 @@
+name: NightmareXia Daily Automation
+
+on:
+  schedule:
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test automation
+        run: echo "NightmareXia automation started"
